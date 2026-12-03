@@ -17,6 +17,7 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 - Minimum **4GB RAM** and a **multi-core processor**
 - Linux-based operating system compatible with the installed Synopsys tools.
 
+
 ## Procedure:
 ### 1. Launch Synopsys Custom Compiler Environment :
      Open Synopsys Custom Compiler and set up the working library.
